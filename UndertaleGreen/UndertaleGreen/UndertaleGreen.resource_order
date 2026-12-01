@@ -2,6 +2,7 @@
   "FolderOrderSettings":[
     {"name":"BattleSystem","order":9,"path":"folders/BattleSystem.yy",},
     {"name":"Attacks","order":13,"path":"folders/BattleSystem/Attacks.yy",},
+    {"name":"Migosp","order":1,"path":"folders/BattleSystem/Attacks/Migosp.yy",},
     {"name":"BattleBoxObjects","order":4,"path":"folders/BattleSystem/BattleBoxObjects.yy",},
     {"name":"BattleMenuObjects","order":6,"path":"folders/BattleSystem/BattleBoxObjects/BattleMenuObjects.yy",},
     {"name":"BattleButtonObjects","order":1,"path":"folders/BattleSystem/BattleButtonObjects.yy",},
@@ -186,6 +187,7 @@
     {"name":"JukeBoxSprite","order":11,"path":"sprites/JukeBoxSprite/JukeBoxSprite.yy",},
     {"name":"MenuSprite","order":3,"path":"sprites/MenuSprite/MenuSprite.yy",},
     {"name":"MercyButtonSprite","order":2,"path":"sprites/MercyButtonSprite/MercyButtonSprite.yy",},
+    {"name":"MigospDanceSprite","order":1,"path":"sprites/MigospDanceSprite/MigospDanceSprite.yy",},
     {"name":"MigospSprite","order":1,"path":"sprites/MigospSprite/MigospSprite.yy",},
     {"name":"Pillars","order":5,"path":"sprites/Pillars/Pillars.yy",},
     {"name":"PlayerSpriteBack","order":1,"path":"sprites/PlayerSpriteBack/PlayerSpriteBack.yy",},
