@@ -9,8 +9,8 @@
   "name":"PuzzleDoorObject",
   "overriddenProperties":[],
   "parent":{
-    "name":"DetailObjects",
-    "path":"folders/Objects/DetailObjects.yy",
+    "name":"PuzzleObjects",
+    "path":"folders/Objects/PuzzleObjects.yy",
   },
   "parentObjectId":{
     "name":"SolidObject",

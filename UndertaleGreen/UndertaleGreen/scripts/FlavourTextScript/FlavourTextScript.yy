@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"FlavourTextScript",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"FlavourTextScript",
+  "parent":{
+    "name":"Texts",
+    "path":"folders/Scripts/Texts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

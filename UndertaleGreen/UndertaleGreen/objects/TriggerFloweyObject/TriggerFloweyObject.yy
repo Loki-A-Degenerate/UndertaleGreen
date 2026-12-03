@@ -1,11 +1,11 @@
 {
   "$GMObject":"",
-  "%Name":"TriggerObject",
+  "%Name":"TriggerFloweyObject",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"TriggerObject",
+  "name":"TriggerFloweyObject",
   "overriddenProperties":[],
   "parent":{
     "name":"FunctionObjects",
@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"TriggerSprite",
-    "path":"sprites/TriggerSprite/TriggerSprite.yy",
+    "name":"TriggerFloweySprite",
+    "path":"sprites/TriggerFloweySprite/TriggerFloweySprite.yy",
   },
   "spriteMaskId":null,
   "visible":false,

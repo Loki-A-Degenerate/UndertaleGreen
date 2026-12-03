@@ -8,8 +8,8 @@
   "name":"PuzzleObjects",
   "overriddenProperties":[],
   "parent":{
-    "name":"FunctionObjects",
-    "path":"folders/Objects/FunctionObjects.yy",
+    "name":"PuzzleObjects",
+    "path":"folders/Objects/PuzzleObjects.yy",
   },
   "parentObjectId":null,
   "persistent":true,

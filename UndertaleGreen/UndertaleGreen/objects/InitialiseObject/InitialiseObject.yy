@@ -10,8 +10,8 @@
   "name":"InitialiseObject",
   "overriddenProperties":[],
   "parent":{
-    "name":"MenuObjects",
-    "path":"folders/MenuSystem/MenuObjects.yy",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -9,8 +9,8 @@
   "name":"SaveObject",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"DetailObjects",
+    "path":"folders/Objects/DetailObjects.yy",
   },
   "parentObjectId":{
     "name":"SolidObject",
