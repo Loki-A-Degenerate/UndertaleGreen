@@ -1,1 +1,1 @@
-text = "";
+textID = 0;

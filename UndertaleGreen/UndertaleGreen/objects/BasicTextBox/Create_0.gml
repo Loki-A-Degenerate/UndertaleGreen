@@ -7,7 +7,7 @@ boxTopY = 160;
 boxWidth = 289;
 boxHeight = 76;
 
-textWidth = 235;
+textWidth = 245;
 textMargin = 32;
 textSpacing = 18;
 

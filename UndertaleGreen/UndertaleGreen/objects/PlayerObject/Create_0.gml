@@ -3,7 +3,8 @@ ySpeed = 0;
 stepCounter = 0;
 neededSteps = 0;
 
-moveSpeed = 2;
+//moveSpeed = 2;
+moveSpeed = 10;
 moveable = false;
 locale = 0;
 

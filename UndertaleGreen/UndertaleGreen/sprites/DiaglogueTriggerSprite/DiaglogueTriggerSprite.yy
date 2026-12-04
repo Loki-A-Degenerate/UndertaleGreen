@@ -19,7 +19,7 @@
   "height":32,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"bd3354cf-32c8-4235-9b5b-27747a52a62f","blendMode":0,"displayName":"default","isLocked":false,"name":"bd3354cf-32c8-4235-9b5b-27747a52a62f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"bd3354cf-32c8-4235-9b5b-27747a52a62f","blendMode":0,"displayName":"default","isLocked":false,"name":"bd3354cf-32c8-4235-9b5b-27747a52a62f","opacity":75.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"DiaglogueTriggerSprite",
   "nineSlice":null,

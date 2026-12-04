@@ -1,4 +1,4 @@
 puzzleSolution = false;
 
-puzzleID = 1;
+puzzleID = 3;
 customSound = ButtonPress;

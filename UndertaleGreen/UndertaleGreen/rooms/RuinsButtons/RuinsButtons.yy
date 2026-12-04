@@ -32,6 +32,7 @@
     {"name":"inst_6807A513","path":"rooms/RuinsButtons/RuinsButtons.yy",},
     {"name":"inst_1FB83A27","path":"rooms/RuinsButtons/RuinsButtons.yy",},
     {"name":"inst_939FB6","path":"rooms/RuinsButtons/RuinsButtons.yy",},
+    {"name":"inst_317BFC5D","path":"rooms/RuinsButtons/RuinsButtons.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -64,6 +65,7 @@
         {"$GMRInstance":"v4","%Name":"inst_6C536019","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6C536019","objectId":{"name":"PuzzleDoorObject","path":"objects/PuzzleDoorObject/PuzzleDoorObject.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":141.0,"y":47.0,},
         {"$GMRInstance":"v4","%Name":"inst_6807A513","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6807A513","objectId":{"name":"WarpObject","path":"objects/WarpObject/WarpObject.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.28125,"scaleY":1.0,"x":120.0,"y":37.0,},
         {"$GMRInstance":"v4","%Name":"inst_939FB6","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_939FB6","objectId":{"name":"WallSwitchTriggerObject","path":"objects/WallSwitchTriggerObject/WallSwitchTriggerObject.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":195.0,"y":49.0,},
+        {"$GMRInstance":"v4","%Name":"inst_317BFC5D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_317BFC5D","objectId":{"name":"DialogueTriggerObject","path":"objects/DialogueTriggerObject/DialogueTriggerObject.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":75.0,"y":53.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Ruins","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Ruins","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":15,"SerialiseWidth":20,"TileSerialiseData":[
           32,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,2147483648,63,94,95,96,97,98,99,100,101,102,

@@ -19,7 +19,7 @@
   "height":32,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"ecdc9cde-e257-47e4-a4c7-d267d78d70ed","blendMode":0,"displayName":"default","isLocked":false,"name":"ecdc9cde-e257-47e4-a4c7-d267d78d70ed","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"ecdc9cde-e257-47e4-a4c7-d267d78d70ed","blendMode":0,"displayName":"default","isLocked":false,"name":"ecdc9cde-e257-47e4-a4c7-d267d78d70ed","opacity":75.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"TriggerFloweySprite",
   "nineSlice":null,

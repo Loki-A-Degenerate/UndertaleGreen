@@ -35,5 +35,5 @@
     "path":"sprites/DiaglogueTriggerSprite/DiaglogueTriggerSprite.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

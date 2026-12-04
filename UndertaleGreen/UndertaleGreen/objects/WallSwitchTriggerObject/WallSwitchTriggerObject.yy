@@ -35,5 +35,5 @@
     "path":"sprites/WallSwitchTriggerSprite/WallSwitchTriggerSprite.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }
