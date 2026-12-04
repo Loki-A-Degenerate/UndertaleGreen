@@ -9,12 +9,14 @@ draw_text_ext(boxLeftX + textMargin, boxTopY + textSpaceY, visibleText, textSpac
 // This is the most revolting code I have ever written.
 // It writes an * per new line.
 var lines = string_count("\n", text[page]);
-var newLine = string_pos("\n", visibleText);
-var newLine45 = string_pos("\n", text[page]);
-show_debug_message(newLine45);
+var newLine1 = string_pos("\n", text[page]);
+var newLine2 = string_pos_ext("\n", text[page], newLine1 + 1);
 for (var i = 0; i < lines; i++) {
-	if newLine > 0 {
-		var asterPos = ((newLine * font_get_size(font)) div textWidth) + 0;
-		draw_text(boxLeftX + textMargin - asterickSpace, boxTopY + textSpaceY + (textSpacing * asterPos), "*");
-	}	
+	var asterPos = ((newLine1 * font_get_size(font)) div textWidth);
+	if (newLine1 <= textIndex) {
+		draw_text(boxLeftX + textMargin - asterickSpace, boxTopY + textSpaceY + (textSpacing * asterPos), "*");		
+	} 
+	if (newLine2 <= textIndex) {
+		draw_text(boxLeftX + textMargin - asterickSpace, boxTopY + textSpaceY + (textSpacing * (asterPos + 1)), "*");
+	}
 }

@@ -1,4 +1,4 @@
 targetX = 160;
 targetY = 125;
-targetRoom = ShadowOfTheRuins;
+targetRoom = Entrance;
 targetFace = FORWARD;

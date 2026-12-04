@@ -22,14 +22,14 @@ if textIndex >= textLength[page] {
 	audio_stop_sound(textSound);
 	// Next page
 	if global.selectButtonPressed {
-		if page < pageNumber - 1 {
+		if page <= pageNumber - 1 {
 			page++;
 			textIndex = 0;
 		}
-		else {
-			endOfText = true;
-			instance_destroy();
-		}
+	}
+	if page == pageNumber {
+		endOfText = true;
+		page = pageNumber - 1;
 	}
 }
 

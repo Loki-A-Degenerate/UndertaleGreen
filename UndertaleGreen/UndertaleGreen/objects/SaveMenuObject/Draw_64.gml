@@ -1,6 +1,6 @@
 draw_sprite_stretched(box, frame, boxLeftX, boxTopY, boxWidth, boxHeight);
 
-draw_set_font(UndertaleFontMenu);
+draw_set_font(UndertaleFontMenuMono);
 if saving {
 	draw_set_colour(c_yellow);
 	draw_text(boxLeftX + 30, boxTopY + 57, "File Saved");
