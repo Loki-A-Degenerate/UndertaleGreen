@@ -1,4 +1,4 @@
-targetX = 140;
+targetX = 145;
 targetY = 80;
 
 targetRoom = RuinsButtons;

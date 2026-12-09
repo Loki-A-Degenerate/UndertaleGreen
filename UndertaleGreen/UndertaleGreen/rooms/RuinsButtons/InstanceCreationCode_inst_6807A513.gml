@@ -1,5 +1,5 @@
-targetX = 129;
-targetY = 240;
+targetX = 130;
+targetY = 220;
 
 targetRoom = SwitchRoomRuins;
 targetFace = BACK;

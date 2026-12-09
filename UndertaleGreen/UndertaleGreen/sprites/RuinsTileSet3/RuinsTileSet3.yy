@@ -1,10 +1,10 @@
 {
   "$GMSprite":"v2",
-  "%Name":"sfe",
+  "%Name":"RuinsTileSet3",
   "bboxMode":0,
-  "bbox_bottom":499,
+  "bbox_bottom":549,
   "bbox_left":0,
-  "bbox_right":499,
+  "bbox_right":599,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,16 +12,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"8d6a373a-33cd-43ae-b2d0-783a1e5a6c20","name":"8d6a373a-33cd-43ae-b2d0-783a1e5a6c20","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1b2f7b72-e73c-44be-a2d7-9c2e2fe21ec6","name":"1b2f7b72-e73c-44be-a2d7-9c2e2fe21ec6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":500,
+  "height":550,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"4e02af41-cc6c-486c-9ac5-6c72d9ecc684","blendMode":0,"displayName":"default","isLocked":false,"name":"4e02af41-cc6c-486c-9ac5-6c72d9ecc684","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"d2c307c8-4b40-4ddb-8e7d-57036ba901ca","blendMode":0,"displayName":"default","isLocked":false,"name":"d2c307c8-4b40-4ddb-8e7d-57036ba901ca","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"sfe",
+  "name":"RuinsTileSet3",
   "nineSlice":null,
   "origin":0,
   "parent":{
@@ -33,7 +33,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"sfe",
+    "%Name":"RuinsTileSet3",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -57,7 +57,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"sfe",
+    "name":"RuinsTileSet3",
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"8d6a373a-33cd-43ae-b2d0-783a1e5a6c20","path":"sprites/sfe/sfe.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"98f657cc-8b2f-4655-a951-4932a5df82a7","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1b2f7b72-e73c-44be-a2d7-9c2e2fe21ec6","path":"sprites/RuinsTileSet3/RuinsTileSet3.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"deaf058a-6b1f-445d-a176-339b40711b62","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":500,
+  "width":600,
 }

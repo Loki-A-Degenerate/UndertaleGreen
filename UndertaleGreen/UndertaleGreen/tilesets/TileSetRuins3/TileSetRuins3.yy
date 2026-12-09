@@ -1,14 +1,14 @@
 {
   "$GMTileSet":"v1",
-  "%Name":"Why",
+  "%Name":"TileSetRuins3",
   "autoTileSets":[],
   "macroPageTiles":{
     "SerialiseHeight":0,
     "SerialiseWidth":0,
     "TileSerialiseData":[],
   },
-  "name":"Why",
-  "out_columns":31,
+  "name":"TileSetRuins3",
+  "out_columns":35,
   "out_tilehborder":2,
   "out_tilevborder":2,
   "parent":{
@@ -18,8 +18,8 @@
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
   "spriteId":{
-    "name":"sfe",
-    "path":"sprites/sfe/sfe.yy",
+    "name":"RuinsTileSet3",
+    "path":"sprites/RuinsTileSet3/RuinsTileSet3.yy",
   },
   "spriteNoExport":false,
   "textureGroupId":{
@@ -34,5 +34,5 @@
   "tileWidth":16,
   "tilexoff":0,
   "tileyoff":0,
-  "tile_count":961,
+  "tile_count":1258,
 }
