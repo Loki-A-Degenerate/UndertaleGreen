@@ -252,7 +252,6 @@
     {"name":"WhiteTransitionSprite","order":5,"path":"sprites/WhiteTransitionSprite/WhiteTransitionSprite.yy",},
     {"name":"TileSetRuins","order":1,"path":"tilesets/TileSetRuins/TileSetRuins.yy",},
     {"name":"TileSetRuins2","order":2,"path":"tilesets/TileSetRuins2/TileSetRuins2.yy",},
-    {"name":"TileSetRuinsBetter","order":3,"path":"tilesets/TileSetRuinsBetter/TileSetRuinsBetter.yy",},
     {"name":"TileSetRuinsTest","order":4,"path":"tilesets/TileSetRuinsTest/TileSetRuinsTest.yy",},
     {"name":"Why","order":5,"path":"tilesets/Why/Why.yy",},
   ],

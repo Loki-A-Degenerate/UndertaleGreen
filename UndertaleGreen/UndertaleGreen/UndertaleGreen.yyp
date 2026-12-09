@@ -312,7 +312,6 @@
     {"id":{"name":"AnotherOne","path":"tilesets/AnotherOne/AnotherOne.yy",},},
     {"id":{"name":"TileSetRuins","path":"tilesets/TileSetRuins/TileSetRuins.yy",},},
     {"id":{"name":"TileSetRuins2","path":"tilesets/TileSetRuins2/TileSetRuins2.yy",},},
-    {"id":{"name":"TileSetRuinsBetter","path":"tilesets/TileSetRuinsBetter/TileSetRuinsBetter.yy",},},
     {"id":{"name":"TileSetRuinsTest","path":"tilesets/TileSetRuinsTest/TileSetRuinsTest.yy",},},
     {"id":{"name":"Why","path":"tilesets/Why/Why.yy",},},
   ],

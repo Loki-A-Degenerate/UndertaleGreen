@@ -1,5 +1,5 @@
-targetX = 143;
-targetY = 235;
+targetX = 155;
+targetY = 222;
 
 targetRoom = RuinsSpikeRoom;
 targetFace = BACK;

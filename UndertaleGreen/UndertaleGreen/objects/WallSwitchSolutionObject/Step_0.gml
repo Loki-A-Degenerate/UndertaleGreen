@@ -20,6 +20,9 @@ if puzzleSolution {
 	}
 }
 
+if global.puzzleSolved[puzzleID] {
+	image_index = 1;
+}
 
 if correctPressed == solutionCount && switchTouched {
 	if global.selectButtonPressed {

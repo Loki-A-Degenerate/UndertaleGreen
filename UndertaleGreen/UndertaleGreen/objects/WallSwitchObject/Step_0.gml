@@ -20,3 +20,7 @@ if switchFlipped && !prevSwitched {
 }
 
 prevSwitched = switchFlipped;
+
+if global.puzzleSolved[puzzleID] {
+	image_index = 1;
+}
