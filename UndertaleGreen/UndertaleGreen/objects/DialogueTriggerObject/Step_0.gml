@@ -8,7 +8,6 @@ if place_meeting(x, y, PlayerObject) {
 		} else {
 			if BasicTextBox.endOfText {
 				if global.selectButtonPressed {
-					show_debug_message("deleting text box?");
 					instance_destroy(BasicTextBox);
 				}
 			}

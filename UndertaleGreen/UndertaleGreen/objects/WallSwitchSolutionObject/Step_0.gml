@@ -23,7 +23,6 @@ if puzzleSolution {
 
 if correctPressed == solutionCount && switchTouched {
 	if global.selectButtonPressed {
-		show_debug_message("we do");
 		switchFlipped = true;
 		global.puzzleSolved[puzzleID] = true;
 	}

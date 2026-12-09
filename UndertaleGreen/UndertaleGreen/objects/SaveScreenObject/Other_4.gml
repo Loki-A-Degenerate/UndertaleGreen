@@ -16,11 +16,18 @@ playerY = ini_read_real("Save1", "y", 0);
 time = ini_read_real("Save1", "timer", 0);
 face = ini_read_real("Save1", "facing", 29);
 
-	global.playerName = ini_read_string("Player", "name", "Sunny");
-	global.lv = ini_read_real("Player", "LV", 1);
-	global.exp = ini_read_real("Player", "exp", 0);
-	global.hp = ini_read_real("Player", "hp", 5);
-	global.maxHp = ini_read_real("Player", "maxHp", 20);
-	global.at = ini_read_real("Player", "at", 0);
-	global.df = ini_read_real("Player", "df", 0);
-	global.gold = ini_read_real("Player", "gold", 0);
+global.playerName = ini_read_string("Player", "name", "Sunny");
+global.lv = ini_read_real("Player", "LV", 1);
+global.exp = ini_read_real("Player", "exp", 0);
+global.hp = ini_read_real("Player", "hp", 5);
+global.maxHp = ini_read_real("Player", "maxHp", 20);
+global.at = ini_read_real("Player", "at", 0);
+global.df = ini_read_real("Player", "df", 0);
+global.gold = ini_read_real("Player", "gold", 0);
+	
+var inventory = ini_read_string("Player", "inventory", "[]");
+global.inventory = json_parse(inventory);
+var puzzles = ini_read_string("Puzzle", "solved", array_create(100, false));
+global.puzzleSolved = json_parse(puzzles);
+	
+ini_close();

@@ -10,7 +10,7 @@ moveable = !(array_contains(global.menuRoom, room) || menuOpen); // Can't move w
 visible  = !array_contains(global.menuRoom, room); // Visible only when not in a specific room
 
 if moveable	{
-	moveSpeed = 4;
+	moveSpeed = 2;
 } else {
 	moveSpeed = 0;
 }
