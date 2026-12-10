@@ -1,0 +1,1 @@
+candyCount = 0;
