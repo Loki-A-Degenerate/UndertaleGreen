@@ -18,8 +18,8 @@
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
   "spriteId":{
-    "name":"RuinTileSet",
-    "path":"sprites/RuinTileSet/RuinTileSet.yy",
+    "name":"RuinsTileSet",
+    "path":"sprites/RuinsTileSet/RuinsTileSet.yy",
   },
   "spriteNoExport":false,
   "textureGroupId":{

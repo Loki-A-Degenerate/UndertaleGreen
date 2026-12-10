@@ -172,7 +172,7 @@
           2159,2160,2161,2162,2163,2164,2165,74,74,2203,2167,2168,2169,2170,2171,2172,2173,2174,2175,2176,2177,
           2178,2179,2180,2181,2182,2183,2184,2185,2186,2187,2188,2189,2190,2191,2192,2193,2194,2195,2196,2197,
           2198,2199,2200,2201,2202,2203,74,
-        ],"TileDataFormat":1,},"tilesetId":{"name":"TileSetRuinsTest","path":"tilesets/TileSetRuinsTest/TileSetRuinsTest.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
+        ],"TileDataFormat":1,},"tilesetId":{"name":"TileSetRuins4","path":"tilesets/TileSetRuins4/TileSetRuins4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"Entrance",
