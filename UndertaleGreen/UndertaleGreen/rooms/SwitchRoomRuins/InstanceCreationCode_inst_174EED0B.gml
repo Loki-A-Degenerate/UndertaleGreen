@@ -1,5 +1,5 @@
-targetX = 145;
-targetY = 80;
+targetX = 141;
+targetY = 87;
 
 targetRoom = RuinsButtons;
 targetFace = FORWARD;

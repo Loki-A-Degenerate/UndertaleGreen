@@ -86,6 +86,19 @@ global.item =
 			canUse : true,
 			canDrop : true,
 		},
+		monsterCandy : 
+		{
+			name : "Monster Candy",
+			nameShort : "MnstrCndy",
+			nameSerious : "MnstrCndy",
+			check : "A bit sweet and a bit chewy, you don't know how long its been there for.",
+			category : "food",
+			
+			heals : 10,
+			
+			canUse : true,
+			canDrop : true,	
+		},
 	},
 	weapon : 
 	{

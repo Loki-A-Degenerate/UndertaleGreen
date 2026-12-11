@@ -33,9 +33,6 @@ if textIndex >= textLength[page] {
 	}
 }
 
-show_debug_message(page <= pageNumber - 1);
-show_debug_message(textIndex);
-
 var currentChar = max(1, floor(textIndex));
 var prevChar = max(1, floor(prevTextIndex));
 var char = string_char_at(text[page], currentChar);

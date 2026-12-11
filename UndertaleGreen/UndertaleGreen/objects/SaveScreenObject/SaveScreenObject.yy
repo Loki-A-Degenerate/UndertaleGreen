@@ -11,8 +11,8 @@
   "name":"SaveScreenObject",
   "overriddenProperties":[],
   "parent":{
-    "name":"MenuSystem",
-    "path":"folders/MenuSystem.yy",
+    "name":"ScreenObjects",
+    "path":"folders/MenuSystem/ScreenObjects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -25,8 +25,11 @@ global.at = ini_read_real("Player", "at", 0);
 global.df = ini_read_real("Player", "df", 0);
 global.gold = ini_read_real("Player", "gold", 0);
 	
-var inventory = ini_read_string("Player", "inventory", "[]");
+var inventory = ini_read_string("Player", "inventory", array_create(16, undefined));
 global.inventory = json_parse(inventory);
+if global.inventory == undefined {
+	global.inventory[0] = global.item.key.brokenToy;
+}
 var puzzles = ini_read_string("Puzzle", "solved", array_create(100, false));
 global.puzzleSolved = json_parse(puzzles);
 	

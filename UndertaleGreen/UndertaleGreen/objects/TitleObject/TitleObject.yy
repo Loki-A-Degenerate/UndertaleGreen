@@ -12,8 +12,8 @@
   "name":"TitleObject",
   "overriddenProperties":[],
   "parent":{
-    "name":"MenuObjects",
-    "path":"folders/MenuSystem/MenuObjects.yy",
+    "name":"ScreenObjects",
+    "path":"folders/MenuSystem/ScreenObjects.yy",
   },
   "parentObjectId":null,
   "persistent":false,
