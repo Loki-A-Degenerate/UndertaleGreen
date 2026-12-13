@@ -186,6 +186,7 @@
     {"id":{"name":"FloweySaveTestScript","path":"scripts/FloweySaveTestScript/FloweySaveTestScript.yy",},},
     {"id":{"name":"GameOverText","path":"scripts/GameOverText/GameOverText.yy",},},
     {"id":{"name":"GameText","path":"scripts/GameText/GameText.yy",},},
+    {"id":{"name":"GetItemByName","path":"scripts/GetItemByName/GetItemByName.yy",},},
     {"id":{"name":"ItemHandlerScript","path":"scripts/ItemHandlerScript/ItemHandlerScript.yy",},},
     {"id":{"name":"LevelUpScript","path":"scripts/LevelUpScript/LevelUpScript.yy",},},
     {"id":{"name":"Macros","path":"scripts/Macros/Macros.yy",},},

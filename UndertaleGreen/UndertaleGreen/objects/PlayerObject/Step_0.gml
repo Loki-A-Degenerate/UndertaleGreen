@@ -83,3 +83,5 @@ if GameControllerObject.RoomData.monsterEncounters {
 if instance_exists(TransitionInObject) {
 	stepCounter = 0;
 }
+
+show_debug_message(global.inventory);

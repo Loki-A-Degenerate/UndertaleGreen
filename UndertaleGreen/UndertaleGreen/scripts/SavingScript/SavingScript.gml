@@ -19,7 +19,15 @@ function SavingScript()
 	
 	var json_puzzle = json_stringify(global.puzzleSolved);
 	ini_write_string("Puzzle", "solved", json_puzzle);	
-	var json_inventory = json_stringify(global.inventory);
+	var tempInventory = array_create(array_length(global.inventory));
+	for (var i = 0; i < array_length(tempInventory); i++) {
+		if is_undefined(global.inventory[i]) {
+			tempInventory[i] = "";
+		} else {
+			tempInventory[i] = global.inventory[i].name;
+		}
+	}
+	var json_inventory = json_stringify(tempInventory);
 	ini_write_string("Player", "inventory", json_inventory);
 	
 	ini_close();	
