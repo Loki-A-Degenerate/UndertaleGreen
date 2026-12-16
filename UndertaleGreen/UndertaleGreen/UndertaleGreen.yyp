@@ -230,6 +230,7 @@
     {"id":{"name":"BattleEncounterSpeechSprite","path":"sprites/BattleEncounterSpeechSprite/BattleEncounterSpeechSprite.yy",},},
     {"id":{"name":"CandyBowlSprite","path":"sprites/CandyBowlSprite/CandyBowlSprite.yy",},},
     {"id":{"name":"DiaglogueTriggerSprite","path":"sprites/DiaglogueTriggerSprite/DiaglogueTriggerSprite.yy",},},
+    {"id":{"name":"DimensionalBoxSprite","path":"sprites/DimensionalBoxSprite/DimensionalBoxSprite.yy",},},
     {"id":{"name":"DummySprite","path":"sprites/DummySprite/DummySprite.yy",},},
     {"id":{"name":"FightButtonSprite","path":"sprites/FightButtonSprite/FightButtonSprite.yy",},},
     {"id":{"name":"FloorButton","path":"sprites/FloorButton/FloorButton.yy",},},

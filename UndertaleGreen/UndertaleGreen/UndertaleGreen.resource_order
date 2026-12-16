@@ -185,6 +185,7 @@
     {"name":"BattleEncounterSpeechSprite","order":3,"path":"sprites/BattleEncounterSpeechSprite/BattleEncounterSpeechSprite.yy",},
     {"name":"CandyBowlSprite","order":23,"path":"sprites/CandyBowlSprite/CandyBowlSprite.yy",},
     {"name":"DiaglogueTriggerSprite","order":9,"path":"sprites/DiaglogueTriggerSprite/DiaglogueTriggerSprite.yy",},
+    {"name":"DimensionalBoxSprite","order":25,"path":"sprites/DimensionalBoxSprite/DimensionalBoxSprite.yy",},
     {"name":"DummySprite","order":2,"path":"sprites/DummySprite/DummySprite.yy",},
     {"name":"FloorSign","order":3,"path":"sprites/FloorSign/FloorSign.yy",},
     {"name":"FloorSpike","order":2,"path":"sprites/FloorSpike/FloorSpike.yy",},

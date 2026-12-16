@@ -1,5 +1,8 @@
 function ItemHandlerScript(_item, _action) {
 	switch _action {
+		case "ADD" :
+			AddItemScript(_item);
+			break;
 		case "USE" :
 			UseItemScript(_item);
 			break;
@@ -12,6 +15,15 @@ function ItemHandlerScript(_item, _action) {
 		case "DROP" :
 			DropItemScript(_item);
 			break;
+	}
+}
+
+function AddItemScript(_item) {
+	for (var i = 0; i < array_length(global.inventory); i++) {
+		if global.inventory[i] == undefined {
+			global.inventory[i] = _item;
+			break;
+		}
 	}
 }
 

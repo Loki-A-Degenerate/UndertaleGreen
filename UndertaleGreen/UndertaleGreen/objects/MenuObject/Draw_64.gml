@@ -8,8 +8,7 @@ draw_text(boxLeftX + 26, boxBotY + 46, "MAIL");
 
 
 // Move the menu soul
-if submenu == "select"
-{
+if submenu == "select" {
 	soulXLeft = boxLeftX + 16;
 	soulYLeft = boxBotY + 18 + (selected * 18);
 		

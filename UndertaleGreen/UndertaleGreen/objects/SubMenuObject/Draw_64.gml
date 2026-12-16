@@ -1,16 +1,22 @@
 draw_sprite_stretched(box, frame, boxRightX, boxTopY, boxRightW, boxRightH);
+var tempInventory = array_create(8, 0);
 
-switch menuType
-{
+switch menuType {
 	case "item":
-		for (var i = 0; i < array_length(global.inventory); i++) 
-		{
-			if global.inventory[i] == undefined {
-				break;
+		for (var i = 0; i < array_length(tempInventory); i++) {
+			var modifier = 0;
+			if tempInventory == undefined {
+				continue;
 			}
-			draw_text(boxRightX + 22, boxTopY + 14 + (i * 16), global.inventory[i].name);
+			if selected > 7 {
+				modifier = selected - 7;
+			}
+			tempInventory[i] = global.inventory[i + modifier];
 		}
-		//show_debug_message(global.inventory[0].itemName);
+		for (var i = 0; i < array_length(tempInventory); i++) {
+			draw_text(boxRightX + 22, boxTopY + 14 + (i * 16), tempInventory[i].name);
+		}
+		show_debug_message(selected);
 		draw_text(boxRightX + 22, boxTopY + 154, "USE");
 		draw_text(boxRightX + 72, boxTopY + 154, "INFO");
 		draw_text(boxRightX + 132, boxTopY + 154, "DROP");

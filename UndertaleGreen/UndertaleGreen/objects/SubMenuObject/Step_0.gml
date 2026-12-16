@@ -15,6 +15,9 @@ if menuType == "item" && !optionState {
 	if keyboard_check_pressed(vk_down) && global.inventory[selected + 1] != undefined {
 		selected++;
 		audio_play_sound(MenuMove, 0, false);
+		if selected > 7 {
+			
+		}
 	} else if  keyboard_check_pressed(vk_up) && selected > 0 {
 		selected--;
 		audio_play_sound(MenuMove, 0, false);
