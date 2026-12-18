@@ -1,17 +1,12 @@
-rightKey = keyboard_check(vk_right);
-leftKey = keyboard_check(vk_left);
-downKey = keyboard_check(vk_down);
-upKey = keyboard_check(vk_up);
-
-if rightKey {
+if global.rightKeyPressed {
 	selected = 1;
-} else if leftKey {
+} else if global.leftKeyPressed {
 	selected = 0;
-} else if downKey {
+} else if global.downKeyPressed {
 	selected = 2;
 }
 if selected == 2 {
-	if upKey {
+	if global.upKeyPressed {
 		selected = 0;
 	}
 }	

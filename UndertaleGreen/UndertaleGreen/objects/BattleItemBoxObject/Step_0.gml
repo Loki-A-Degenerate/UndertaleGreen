@@ -1,7 +1,7 @@
 event_inherited();
 
 // Move the soul in relative positions in the menu box
-if upKey {
+if global.upKeyPressed {
 	var newIndex = itemSelected - 2;
 	if newIndex < 0 {
 		newIndex += 4;
@@ -11,7 +11,7 @@ if upKey {
 		itemSelected = newIndex;
 		audio_play_sound(MenuMove, 0, false);
 	}
-} else if downKey {
+} else if global.downKeyPressed {
 	var newIndex = itemSelected + 2;
 
 	if newIndex > 3 {
@@ -22,7 +22,7 @@ if upKey {
 		itemSelected = newIndex;
 		audio_play_sound(MenuMove, 0, false);
 	}
-} else if rightKey {
+} else if global.rightKeyPressed {
 	if itemSelected mod 2 == 1 { // If it's on the top right specifically, Undertale weird.
 		var newPage = curPage + 1;
 		
@@ -45,7 +45,7 @@ if upKey {
 			audio_play_sound(MenuMove, 0, false);
 		}
 	}
-} else if leftKey {
+} else if global.leftKeyPressed {
 	if itemSelected mod 2 == 0 { // If item selected is on the top left.
 		var newPage = curPage - 1;
 		

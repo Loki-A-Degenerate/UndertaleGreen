@@ -1,10 +1,5 @@
-rightKey = keyboard_check(vk_right);
-leftKey = keyboard_check(vk_left);
-downKey = keyboard_check(vk_down);
-upKey = keyboard_check(vk_up);
-
 //var inBlockedRoom = (room == IntroRoom || room == StoryRoom || room == ConfigMenu || room == BattleRoom || room == InstructionsRoom || room == SaveRoom);
-var menuOpen = instance_exists(MenuObject) || instance_exists(BasicTextBox) || instance_exists(SaveMenuObject) || instance_exists(BattleEncounterObject) || instance_exists(JukeBoxUIObject);
+var menuOpen = instance_exists(MenuObject) || instance_exists(BasicTextBox) || instance_exists(SaveMenuObject) || instance_exists(BattleEncounterObject) || instance_exists(JukeBoxUIObject) || instance_exists(DimensionalBoxMenuObject);
 
 moveable = !(array_contains(global.menuRoom, room) || menuOpen); // Can't move when in a specific room
 visible  = !array_contains(global.menuRoom, room); // Visible only when not in a specific room
@@ -15,8 +10,8 @@ if moveable	{
 	moveSpeed = 0;
 }
 
-xSpeed = (rightKey - leftKey) * moveSpeed;
-ySpeed = (downKey - upKey) * moveSpeed;
+xSpeed = (global.rightKeyPressed - global.leftKeyPressed) * moveSpeed;
+ySpeed = (global.downKeyPressed - global.upKeyPressed) * moveSpeed;
 
 //Set sprite
 image_speed = 0.13;
@@ -84,4 +79,6 @@ if instance_exists(TransitionInObject) {
 	stepCounter = 0;
 }
 
-//show_debug_message(room);
+//with (all) {
+//    show_debug_message("{0} ({1}) at ({2}, {3})", id, object_get_name(object_index), x, y);
+//}

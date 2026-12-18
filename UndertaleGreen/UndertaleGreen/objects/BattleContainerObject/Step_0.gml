@@ -11,10 +11,10 @@ if !instance_exists(BattleSubMenuObject) && !instance_exists(BattleArenaObject) 
 	}
 	
 	// Move Soul
-	if keyboard_check_pressed(vk_left) {
+	if global.leftKeyPressed {
 		selected--;
 		audio_play_sound(MenuMove, 0, false);
-	} else if keyboard_check_pressed(vk_right) {
+	} else if global.rightKeyPressed {
 		selected++;
 		audio_play_sound(MenuMove, 0, false);
 	}

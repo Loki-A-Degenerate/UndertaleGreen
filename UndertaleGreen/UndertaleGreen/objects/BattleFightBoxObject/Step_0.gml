@@ -1,12 +1,12 @@
 event_inherited();
 
-if upKey {
+if global.upKeyPressed {
 	selectedY--;
 	if selectedY < 0 {
 		selectedY = array_length(BattleContainerObject.enemies) - 1;
 	}
 	audio_play_sound(MenuMove, 0, false);
-} else if downKey {
+} else if global.downKeyPressed {
 	selectedY++;
 	if selectedY > array_length(BattleContainerObject.enemies) - 1 {
 		selectedY = 0;

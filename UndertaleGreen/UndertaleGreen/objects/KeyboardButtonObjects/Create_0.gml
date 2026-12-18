@@ -10,4 +10,9 @@ global.menuButtonPressed = false;
 
 global.inputConsumed = false;
 
+global.leftKeyPressed = false;
+global.rightKeyPressed = false;
+global.upKeyPressed = false;
+global.downKeyPressed = false;
+
 num = 1;

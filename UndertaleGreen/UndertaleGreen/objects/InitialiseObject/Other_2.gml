@@ -396,6 +396,8 @@ global.inventory[7] = global.item.food.OKButterscotchPie;
 
 global.mailList = [global.mail.introMail];
 
+global.dimensionalBox = array_create(32, undefined);
+
 global.weapon = [global.item.weapon.fryingPan];
 global.armour = [global.item.armour.simpleApron];
 global.patch = [global.item.patch.sewnHeart];

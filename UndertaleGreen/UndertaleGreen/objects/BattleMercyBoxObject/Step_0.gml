@@ -1,13 +1,13 @@
 event_inherited();
 
 if !fleeing {
-	if upKey {
+	if global.upKeyPressed {
 		selectedY--;
 		if selectedY < 0 {
 			selectedY = 1;
 		}
 	audio_play_sound(MenuMove, 0, false);
-	} else if downKey {
+	} else if global.downKeyPressed {
 		selectedY++;
 		if selectedY > 1 {
 			selectedY = 0;

@@ -26,10 +26,10 @@ if !instance_exists(SubMenuObject) && submenu != "select" {
 }
 
 // Change what you selected if you're in the main menu.
-if submenu == "select" && keyboard_check_pressed(vk_down) && selected < 2 {
+if submenu == "select" && global.downKeyPressed && selected < 2 {
 		selected++;
 		audio_play_sound(MenuMove, 0, false);
-} else if submenu == "select" && keyboard_check_pressed(vk_up) && selected > 0 {
+} else if submenu == "select" && global.upKeyPressed && selected > 0 {
 		selected--;
 		audio_play_sound(MenuMove, 0, false);
 }

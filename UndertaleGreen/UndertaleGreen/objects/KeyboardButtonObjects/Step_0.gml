@@ -8,6 +8,11 @@ global.deselectButtonPressed = keyboard_check_pressed(global.deselectKey) || key
 //open menu
 global.menuButtonPressed = keyboard_check_pressed(global.menuKey) || keyboard_check_pressed(vk_control);
 
+global.rightKeyPressed = keyboard_check(vk_right);
+global.leftKeyPressed = keyboard_check(vk_left);
+global.downKeyPressed = keyboard_check(vk_down);
+global.upKeyPressed = keyboard_check(vk_up);
+
 if keyboard_check_pressed(vk_f4) 
 {
 	window_set_fullscreen(!window_get_fullscreen());
