@@ -180,7 +180,7 @@ global.item =
 			nameSerious : "Snowflake",
 			check : "A patch of snow.",
 			category : "patch",
-			use : "",
+			use : "You feel your heart getting more sensitive.",
 			ext_df : 5,
 			
 			canUse : true,
@@ -385,14 +385,6 @@ global.menuRoom = [
 ];
 
 global.inventory = array_create(16, undefined);
-global.inventory[0] = global.item.key.brokenToy;
-global.inventory[1] = global.item.weapon.fryingPan;
-global.inventory[2] = global.item.armour.newApron;
-global.inventory[3] = global.item.food.OKButterscotchPie;
-global.inventory[4] = global.item.food.OKButterscotchPie;
-global.inventory[5] = global.item.food.OKButterscotchPie;
-global.inventory[6] = global.item.food.OKButterscotchPie;
-global.inventory[7] = global.item.food.OKButterscotchPie;
 
 global.mailList = [global.mail.introMail];
 

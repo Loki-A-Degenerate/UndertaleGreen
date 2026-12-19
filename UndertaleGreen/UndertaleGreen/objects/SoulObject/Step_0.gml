@@ -7,11 +7,6 @@ var base_speed = 4;
 if (BattleArenaObject.changing || BattleArenaObject.shieldMode) base_speed = 0;
 if (keyboard_check(vk_shift)) base_speed = 2;
 
-rightKey = keyboard_check(vk_right);
-leftKey = keyboard_check(vk_left);
-downKey = keyboard_check(vk_down);
-upKey = keyboard_check(vk_up);
-
 if BattleArenaObject.shieldMode {
 	if !instance_exists(FryingPanObject) {
 		with instance_create_layer(x, y, "BattleInstances", FryingPanObject) {
@@ -20,8 +15,8 @@ if BattleArenaObject.shieldMode {
 	}
 }
 
-var xSpeed = (rightKey - leftKey) * base_speed;
-var ySpeed = (downKey - upKey) * base_speed;
+var xSpeed = (global.rightKeyHeld - global.leftKeyHeld) * base_speed;
+var ySpeed = (global.downKeyHeld - global.upKeyHeld) * base_speed;
 
 //Collisions
 if place_meeting(x + xSpeed, y, SolidObject) == true {

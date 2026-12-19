@@ -10,8 +10,8 @@ if moveable	{
 	moveSpeed = 0;
 }
 
-xSpeed = (global.rightKeyPressed - global.leftKeyPressed) * moveSpeed;
-ySpeed = (global.downKeyPressed - global.upKeyPressed) * moveSpeed;
+xSpeed = (global.rightKeyHeld - global.leftKeyHeld) * moveSpeed;
+ySpeed = (global.downKeyHeld - global.upKeyHeld) * moveSpeed;
 
 //Set sprite
 image_speed = 0.13;

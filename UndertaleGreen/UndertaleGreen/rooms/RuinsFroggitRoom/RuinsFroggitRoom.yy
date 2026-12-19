@@ -1,7 +1,7 @@
 {
   "$GMRoom":"v1",
   "%Name":"RuinsFroggitRoom",
-  "creationCodeFile":"",
+  "creationCodeFile":"rooms/RuinsFroggitRoom/RoomCreationCode.gml",
   "inheritCode":false,
   "inheritCreationOrder":false,
   "inheritLayers":false,

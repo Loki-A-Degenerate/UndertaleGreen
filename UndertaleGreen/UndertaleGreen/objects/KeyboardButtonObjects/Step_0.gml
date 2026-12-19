@@ -8,10 +8,15 @@ global.deselectButtonPressed = keyboard_check_pressed(global.deselectKey) || key
 //open menu
 global.menuButtonPressed = keyboard_check_pressed(global.menuKey) || keyboard_check_pressed(vk_control);
 
-global.rightKeyPressed = keyboard_check(vk_right);
-global.leftKeyPressed = keyboard_check(vk_left);
-global.downKeyPressed = keyboard_check(vk_down);
-global.upKeyPressed = keyboard_check(vk_up);
+global.rightKeyHeld = keyboard_check(vk_right);
+global.leftKeyHeld = keyboard_check(vk_left);
+global.downKeyHeld = keyboard_check(vk_down);
+global.upKeyHeld = keyboard_check(vk_up);
+
+global.rightKeyPressed= keyboard_check_pressed(vk_right);
+global.leftKeyPressed = keyboard_check_pressed(vk_left);
+global.downKeyPressed = keyboard_check_pressed(vk_down);
+global.upKeyPressed = keyboard_check_pressed(vk_up);
 
 if keyboard_check_pressed(vk_f4) 
 {
@@ -28,7 +33,6 @@ if keyboard_check(vk_escape) {
 		instance_destroy();
 	}
 }
-
 
 // Check for a key press (e.g., the "S" key)
 if (keyboard_check_pressed(ord("E"))) {

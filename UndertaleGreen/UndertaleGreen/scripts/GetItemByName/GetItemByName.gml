@@ -11,6 +11,10 @@ function GetItemByName(_name) {
 			return global.item.food.flyCandy;
 		case "Fried Egg" :
 			return global.item.food.friedEgg;
+		case "Cheese" :
+			return global.item.food.cheese;
+		case "Monster Candy" :
+			return global.item.food.monsterCandy;
 		// Weapon
 		case "Rusted Pan" :
 			return global.item.weapon.fryingPan;
@@ -22,6 +26,16 @@ function GetItemByName(_name) {
 		case "New Apron" :
 			return global.item.armour.newApron;
 		// Patch
+		case "Sewn Heart" :
+			return global.item.patch.sewnHeart;
+		case "Snowflake" :
+			return global.item.patch.snowFlake;
+		case "Chef's Badge" :
+			return global.item.patch.chefBadge;
+		case "The Delta Rune" :
+			return global.item.patch.deltaRune;
+		case "Flower Patch" :
+			return global.item.patch.flowerPatch;
 		// Ingredient
 		// Key
 		case "Broken Toy" :

@@ -30,6 +30,7 @@ var inventoryData = ini_read_string("Player", "inventory", "");
 var inventory = string_split(inventoryData, "|");
 
 global.inventory = array_create(16, undefined);
+show_debug_message(min(array_length(inventory), 16));
 
 for (var i = 0; i < min(array_length(inventory), 16); i++)
 {
@@ -37,6 +38,9 @@ for (var i = 0; i < min(array_length(inventory), 16); i++)
     {
         global.inventory[i] = GetItemByName(inventory[i]);
     }
+	show_debug_message(i);
+	show_debug_message(inventory[i]);
+	show_debug_message(global.inventory[i]);
 }
 //var inventory = json_parse(jsonInventory);
 //global.inventory = array_create(array_length(inventory), undefined);
