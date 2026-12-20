@@ -30,27 +30,14 @@ var inventoryData = ini_read_string("Player", "inventory", "");
 var inventory = string_split(inventoryData, "|");
 
 global.inventory = array_create(16, undefined);
-show_debug_message(min(array_length(inventory), 16));
 
-for (var i = 0; i < min(array_length(inventory), 16); i++)
-{
-    if (inventory[i] != "~" && inventory[i] != "")
-    {
+for (var i = 0; i < min(array_length(inventory), 16); i++) {
+    if inventory[i] != "~" && inventory[i] != "" {
         global.inventory[i] = GetItemByName(inventory[i]);
     }
-	show_debug_message(i);
-	show_debug_message(inventory[i]);
-	show_debug_message(global.inventory[i]);
 }
-//var inventory = json_parse(jsonInventory);
-//global.inventory = array_create(array_length(inventory), undefined);
-//for (var i = 0; i < array_length(inventory); i++) {
-//    if (inventory[i] != "") {
-//        global.inventory[i] = GetItemByName(inventory[i]);
-//    }
-//}
+
 var puzzles = ini_read_string("Puzzle", "solved", array_create(100, false));
-show_debug_message(puzzles);
 global.puzzleSolved = json_parse(puzzles);
 	
 ini_close();

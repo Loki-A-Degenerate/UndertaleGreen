@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"InsertItemBoxScript",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"InsertItemBoxScript",
+  "parent":{
+    "name":"ItemScripts",
+    "path":"folders/Scripts/ItemScripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

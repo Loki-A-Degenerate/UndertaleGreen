@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"GetItemByName",
   "parent":{
-    "name":"Scripts",
-    "path":"folders/Scripts.yy",
+    "name":"ItemScripts",
+    "path":"folders/Scripts/ItemScripts.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

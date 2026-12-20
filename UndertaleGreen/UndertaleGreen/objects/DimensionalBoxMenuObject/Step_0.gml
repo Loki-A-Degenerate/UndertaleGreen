@@ -4,11 +4,13 @@ if global.deselectButtonPressed {
 
 // Move up/down
 if global.downKeyPressed {
-	if selectedY < 8 {
+	if selectedY < 7 {
 		selectedY++;
 	} else {
-		selectedY = 8;
-		boxOffset++;
+		selectedY = 7;
+		if global.inventory[boxOffset + selectedY] != undefined {
+			boxOffset++;
+		} 
 	}
 } else if global.upKeyPressed {
 	if selectedY != 0 {
@@ -32,3 +34,5 @@ if global.rightKeyPressed {
 		selectedX = 0;
 	}
 }
+
+// Select inventory item

@@ -8,11 +8,9 @@ draw_sprite(DimensionalBoxMenuSprite, -1, xx, yy);
 draw_sprite_ext(DimensionalBoxDividerSprite, -1, xx + 148, yy + 39, 0.5, 0.5, 0, c_white, 1);
 
 var tempInventory = [];
-var count = min(8, array_length(global.inventory));
-array_copy(tempInventory, 0, global.inventory, 0, 8);
+//array_copy(tempInventory, 0, global.inventory, 0, 8);
 var tempBoxInventory = [];
 //array_create(8, global.dimensionalBox);
-show_debug_message(tempInventory);
 // Box inventory
 for (var i = 0; i < 8; i++) {
 	
@@ -26,10 +24,11 @@ for (var i = 0; i < 8; i++) {
 
 // Player inventory
 for (var i = 0; i < 8; i++) {
-	if global.inventory[i] != undefined {
-		draw_text(xx + 33, yy + 28 + (i * 16), global.inventory[i + boxOffset].nameShort);
+	if global.inventory[i + boxOffset] != undefined {
+		tempInventory[i] = global.inventory[i + boxOffset];
+		draw_text(xx + 33, yy + 28 + (i * 16), tempInventory[i].nameShort);
 	} else {
-		draw_sprite_ext(DimensionalBoxEmptyInventorySprite, -1, xx + 38, yy + 23 + (i * 16), 0.5, 0.5, 0, c_white, 1);
+		draw_sprite_ext(DimensionalBoxEmptyInventorySprite, -1, xx + 33, yy + 23 + ((i + 1) * 16), 0.5, 0.5, 0, c_white, 1);
 	}
 }
 
@@ -37,3 +36,8 @@ for (var i = 0; i < 8; i++) {
 draw_sprite(SoulMenuSprite, 0, heartX + selectedX, heartY + (selectedY * 16));
 
 // Arrows
+if global.inventory[8] != undefined && boxOffset == 0 {
+	draw_sprite_ext(InventoryArrowSprite, 0, 24, 24, 1, 1, 0, c_white, 1);
+} else if boxOffset > 0 {
+	draw_sprite_ext(InventoryArrowSprite, 0, 33, 177, 1, 1, 180, c_white, 1);
+}
