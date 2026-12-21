@@ -8,8 +8,8 @@
   "name":"ExampleEnemy",
   "overriddenProperties":[],
   "parent":{
-    "name":"RuinsMonsters",
-    "path":"folders/BattleSystem/RuinsMonsters.yy",
+    "name":"Objects",
+    "path":"folders/BattleSystem/Monsters/RuinsMonsters/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

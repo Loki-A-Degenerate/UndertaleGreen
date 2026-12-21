@@ -16,3 +16,5 @@ flashing = false;
 flashVisible = true; // controls drawing
 
 locale = PlayerObject.locale;
+
+encounter = 0;

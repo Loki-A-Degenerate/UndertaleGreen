@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"RuinsMonsters",
-    "path":"folders/BattleSystem/RuinsMonsters.yy",
+    "name":"Sprites",
+    "path":"folders/BattleSystem/Monsters/RuinsMonsters/Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

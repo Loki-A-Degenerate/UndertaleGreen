@@ -9,8 +9,8 @@
   "name":"DialogueTriggerObject",
   "overriddenProperties":[],
   "parent":{
-    "name":"FunctionObjects",
-    "path":"folders/Objects/FunctionObjects.yy",
+    "name":"TriggerObjects",
+    "path":"folders/Objects/FunctionObjects/TriggerObjects.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"DiaglogueTriggerSprite",
-    "path":"sprites/DiaglogueTriggerSprite/DiaglogueTriggerSprite.yy",
+    "name":"DialogueTriggerSprite",
+    "path":"sprites/DialogueTriggerSprite/DialogueTriggerSprite.yy",
   },
   "spriteMaskId":null,
   "visible":false,

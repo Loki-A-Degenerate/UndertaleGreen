@@ -1,4 +1,4 @@
-function FlavourTextScript(_textID){
+function FlavourTextScript(_textID){ // Sign and object interactions
 	var _text = " ";
 	switch _textID {
 		case 0 :

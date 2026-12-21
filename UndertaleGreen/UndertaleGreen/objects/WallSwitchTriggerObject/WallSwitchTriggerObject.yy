@@ -9,8 +9,8 @@
   "name":"WallSwitchTriggerObject",
   "overriddenProperties":[],
   "parent":{
-    "name":"FunctionObjects",
-    "path":"folders/Objects/FunctionObjects.yy",
+    "name":"TriggerObjects",
+    "path":"folders/Objects/FunctionObjects/TriggerObjects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

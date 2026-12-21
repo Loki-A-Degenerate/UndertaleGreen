@@ -75,6 +75,7 @@ if GameControllerObject.RoomData.monsterEncounters {
 		instance_create_layer(PlayerObject.x, PlayerObject.y - 30, "Instances", BattleEncounterObject);
 	}
 }
+
 if instance_exists(TransitionInObject) {
 	stepCounter = 0;
 }

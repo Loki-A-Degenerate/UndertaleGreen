@@ -1,6 +1,6 @@
 {
   "$GMSequence":"v1",
-  "%Name":"Froggit",
+  "%Name":"FroggitAnimation",
   "autoRecord":true,
   "backdropHeight":768,
   "backdropImageOpacity":0.5,
@@ -24,7 +24,7 @@
     "resourceType":"KeyframeStore<MomentsEventKeyframe>",
     "resourceVersion":"2.0",
   },
-  "name":"Froggit",
+  "name":"FroggitAnimation",
   "parent":{
     "name":"Sequences",
     "path":"folders/Sequences.yy",

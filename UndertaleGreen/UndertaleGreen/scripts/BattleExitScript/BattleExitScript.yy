@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"BattleExitScript",
   "parent":{
-    "name":"Scripts",
-    "path":"folders/Scripts.yy",
+    "name":"BattleScripts",
+    "path":"folders/Scripts/BattleScripts.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

@@ -1,4 +1,4 @@
-if (!soulMove) { // I can definitely replace this with something
+if !soulMove { // I can definitely replace this with something
     flashCount = 3;
     flashTimer = 0;
     flashing = true;
@@ -37,4 +37,3 @@ if flashing {
 	}
 }
 
-show_debug_message(locale);

@@ -1,12 +1,12 @@
 {
   "$GMScript":"v1",
-  "%Name":"EnemyConstructor",
+  "%Name":"Froggit",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"EnemyConstructor",
+  "name":"Froggit",
   "parent":{
-    "name":"Constructors",
-    "path":"folders/Scripts/Constructors.yy",
+    "name":"RuinsMonsters",
+    "path":"folders/Scripts/Constructors/RuinsMonsters.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

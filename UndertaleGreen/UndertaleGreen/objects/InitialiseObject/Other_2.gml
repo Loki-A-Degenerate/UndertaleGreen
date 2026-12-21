@@ -372,6 +372,10 @@ global.mail =
 		
 }
 
+global.enemy = {
+	froggit: {name: "Froggit", sprite: FroggitBodySprite, hp: 100, at: 100, df: 100,},
+}
+
 global.menuRoom = [
 	InitialRoom,
 	ScreenRooms,
@@ -393,3 +397,5 @@ global.dimensionalBox = array_create(32, undefined);
 global.weapon = [global.item.weapon.fryingPan];
 global.armour = [global.item.armour.simpleApron];
 global.patch = [global.item.patch.sewnHeart];
+
+global.monsterEncounter = array_create(3, undefined);

@@ -46,7 +46,7 @@ switch fleeMessageChance {
 
 if fleeing {
 	if !instance_exists(SoulFleeObject) {
-		instance_create_layer(soulX, soulY, "Instances", SoulFleeObject);
+		instance_create_layer(soulX, soulY, "Instances", SoulFleeObject); // Battle exit script is in here
 		audio_play_sound(SoulEscape, 0, false);
 	}
 }

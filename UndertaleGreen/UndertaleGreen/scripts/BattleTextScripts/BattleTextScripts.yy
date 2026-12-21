@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BattleTextScripts",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BattleTextScripts",
+  "parent":{
+    "name":"Texts",
+    "path":"folders/Scripts/Texts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
