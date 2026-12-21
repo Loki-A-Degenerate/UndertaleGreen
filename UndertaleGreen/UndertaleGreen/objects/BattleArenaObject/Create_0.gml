@@ -20,3 +20,5 @@ shieldMode = false;
 shieldBoxLength = 100;
 
 alarm[0] = 300;
+
+attacks = [];

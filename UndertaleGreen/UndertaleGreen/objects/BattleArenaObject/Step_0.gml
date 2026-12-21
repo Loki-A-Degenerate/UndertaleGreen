@@ -37,7 +37,13 @@ if battleStart {
 }
 
 if !changing {
-	global.hp -= 0.01;
+	for (var i = 0; i < array_length(global.monsterEncounter); i++) {
+		if global.monsterEncounter[i] != undefined {
+			attacks[i] = global.monsterEncounter[i].PickAttack;
+		}
+		//show_debug_message(global.monsterEncounter[i].PickAttack);
+	}
+	show_debug_message(attacks);
 }
 
 //show_debug_message(changing);
