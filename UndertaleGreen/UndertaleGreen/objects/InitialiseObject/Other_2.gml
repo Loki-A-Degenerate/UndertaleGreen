@@ -338,8 +338,8 @@ global.item =
 		{
 			name : "Kitchen Knife",
 			nameShort : "KitnKnife",
-			nameSerious : "",
-			check : "",
+			nameSerious : "Knife",
+			check : "It's sharp, careful who you point it at.",
 			category : "tool",
 			
 			canUse : true,

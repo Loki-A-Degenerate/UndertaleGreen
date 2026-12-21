@@ -37,11 +37,30 @@ function GetItemByName(_name) {
 		case "Flower Patch" :
 			return global.item.patch.flowerPatch;
 		// Ingredient
+		case "Butter" :
+			return global.item.ingredient.butter;
+		case "Cinnamon" :
+			return global.item.ingredient.cinnamon;
+		case "Eggs" :
+			return global.item.ingredient.eggs;
+		case "Flour" :
+			return global.item.ingredient.flour;
+		case "Flies" :
+			return global.item.ingredient.flies;
 		// Key
 		case "Broken Toy" :
 			return global.item.key.brokenToy;
 		case "Special Record" :
 			return global.item.key.specialRecord;
+		// Tool
+		case "Pot" :
+			return global.item.tool.pot;
+		case "Mortor and Pestle" :
+			return global.item.tool.mortorNPestle;
+		case "Kitchen Knife" :
+			return global.item.tool.kitchenKnife;
+		case "Cutting Board" :
+			return global.item.tool.cuttingBoard;
 	}
 	
 	return undefined;
