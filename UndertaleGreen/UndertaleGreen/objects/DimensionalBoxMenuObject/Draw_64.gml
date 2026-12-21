@@ -8,12 +8,10 @@ draw_sprite(DimensionalBoxMenuSprite, -1, xx, yy);
 draw_sprite_ext(DimensionalBoxDividerSprite, -1, xx + 148, yy + 39, 0.5, 0.5, 0, c_white, 1);
 
 var tempInventory = [];
-//array_copy(tempInventory, 0, global.inventory, 0, 8);
 var tempBoxInventory = [];
-//array_create(8, global.dimensionalBox);
+
 // Box inventory
 for (var i = 0; i < 8; i++) {
-	
 	if global.dimensionalBox[i + boxOffset] != undefined {
 		tempBoxInventory[i] = global.dimensionalBox[i + boxOffset];
 		draw_text(xx + 178, yy + 28 + (i * 16), tempBoxInventory[i].nameShort);

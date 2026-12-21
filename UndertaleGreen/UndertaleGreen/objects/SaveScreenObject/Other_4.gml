@@ -26,7 +26,6 @@ global.df = ini_read_real("Player", "df", 0);
 global.gold = ini_read_real("Player", "gold", 0);
 	
 var inventoryData = ini_read_string("Player", "inventory", "");
-
 var inventory = string_split(inventoryData, "|");
 
 global.inventory = array_create(16, undefined);
@@ -39,5 +38,16 @@ for (var i = 0; i < min(array_length(inventory), 16); i++) {
 
 var puzzles = ini_read_string("Puzzle", "solved", array_create(100, false));
 global.puzzleSolved = json_parse(puzzles);
+
+var boxData = ini_read_string("Box", "dimensionalBox", "");
+var box = string_split(boxData, "|");
+
+global.dimensionalBox = array_create(32, undefined);
+
+for (var j = 0; j < min(array_length(box), 32); j++) {
+	if box[j] != "~" && box[j] != "" {
+		global.dimensionalBox[j] = GetItemByName(box[j]);
+	}
+}
 	
 ini_close();

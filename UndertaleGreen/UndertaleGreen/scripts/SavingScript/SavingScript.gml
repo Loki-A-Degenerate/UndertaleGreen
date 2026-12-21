@@ -20,31 +20,33 @@ function SavingScript()
 	var json_puzzle = json_stringify(global.puzzleSolved);
 	ini_write_string("Puzzle", "solved", json_puzzle);	
 	
-	//var tempInventory = array_create(array_length(global.inventory));
-	//for (var i = 0; i < array_length(tempInventory); i++) {
-	//	if is_undefined(global.inventory[i]) {
-	//		tempInventory[i] = "e";
-	//	} else {
-	//		tempInventory[i] = global.inventory[i].name;
-	//	}
-	//}
 	var inventoryData = "";
-
-	for (var i = 0; i < array_length(global.inventory); i++)
-	{
+	for (var i = 0; i < array_length(global.inventory); i++) {
 		var itemName = "~";
-
-		if (!is_undefined(global.inventory[i]))
-		{
+		if !is_undefined(global.inventory[i]) {
 		    itemName = global.inventory[i].name;
 		}
-
-		if (i > 0) inventoryData += "|";
-
+		if i > 0 {
+			inventoryData += "|";
+		}
 		inventoryData += itemName;
 	}
 
 	ini_write_string("Player", "inventory", inventoryData);
+	
+	var boxData = "";
+	for (var j = 0; j < array_length(global.dimensionalBox); j++) {
+		var itemName = "~";
+		if !is_undefined(global.dimensionalBox[j]) {
+			itemName = global.dimensionalBox[j].name;
+		}
+		if j > 0 {
+			boxData += "|";
+		}
+		boxData += itemName;
+	}
+	
+	ini_write_string("Box", "dimensionalBox", boxData);
 	
 	ini_close();	
 }
