@@ -11,8 +11,11 @@ function Monster(_name, _sprite, _hp, _at, _df, _exp, _gold) constructor {
 	
 	sparable = false;
 	check = "";
-	acts = ["Check", "Feed"];
+	acts = ["Check", "Offer"];
+	encounterText = "";
 	flavourText = [];
+	positionX = 0;
+	positionY = 0;
 	
 	static takeDamage = function(_amount) {
 		hp -= _amount;

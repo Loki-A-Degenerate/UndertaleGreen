@@ -1,6 +1,7 @@
 xPos = 0;
 yPos = 0;
 locale = "";
+encounter = 0;
 
 sound = audio_play_sound(BattleEncounterSound, 0, false);
 

@@ -1,0 +1,1 @@
+encounter = new Froggit();
