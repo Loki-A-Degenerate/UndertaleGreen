@@ -13,14 +13,27 @@ switch menuType {
 
 if menuType == "item" && !optionState {
 	if keyboard_check_pressed(vk_down) && global.inventory[selected + 1] != undefined {
+		audio_play_sound(MenuMove, 0, false);
+		if selected < 7 {
 		selected++;
-		audio_play_sound(MenuMove, 0, false);
-		if selected > 7 {
-			
+		} else {
+			selected = 7;
+			if selected + inventOffset < array_length(global.inventory) - 1 {
+				if global.inventory[selected + inventOffset + 1] != undefined {
+					inventOffset++;
+				}
+			}
 		}
-	} else if  keyboard_check_pressed(vk_up) && selected > 0 {
-		selected--;
+	} else if keyboard_check_pressed(vk_up) {
 		audio_play_sound(MenuMove, 0, false);
+		if selected != 0 {
+			selected--;
+		} else {
+			selected = 0;
+			if inventOffset > 0 {
+				inventOffset--;			
+			}
+		}
 	}
 	if global.selectButtonPressed && selectedItem == 0 {
 		selectedItem = global.inventory[selected];

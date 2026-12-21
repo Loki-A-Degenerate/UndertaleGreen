@@ -24,6 +24,8 @@ soul = SoulMenuSprite;
 menuType = MenuObject.submenu;
 optionState = false;
 
+inventOffset = 0;
+
 name = global.playerName;
 lv = global.lv;
 hpMax = global.maxHp;

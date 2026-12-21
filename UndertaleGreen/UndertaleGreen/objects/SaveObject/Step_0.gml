@@ -1,5 +1,5 @@
 if distance_to_object(PlayerObject) < 4 && !instance_exists(SaveMenuObject) {
-	if global.selectButtonPressed {
+	if global.selectButtonPressed && !instance_exists(MenuObject) {
 		//SavingScript();
 		//instance_create_layer(0, 0, "Instances", SaveMenuObject);
 		audio_play_sound(Heal, 0, false);
@@ -20,5 +20,3 @@ if distance_to_object(PlayerObject) < 4 && !instance_exists(SaveMenuObject) {
 if !instance_exists(FloweyHide) {
 	visible = true;
 }
-
-//show_debug_message(depth);

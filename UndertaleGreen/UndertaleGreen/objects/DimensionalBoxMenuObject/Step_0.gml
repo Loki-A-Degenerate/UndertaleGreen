@@ -11,7 +11,9 @@ if global.downKeyPressed {
 		selectedY = 7;
 		 // if inventory full, I'm pretty sure there's a better way of doing this.
 		if inventOffset + selectedY < array_length(global.inventory) - 1 && selectedX == 0 {
-			inventOffset++;
+			if global.inventory[inventOffset + selectedY] != undefined {
+				inventOffset++;
+			}
 		} 
 		
 		if global.dimensionalBox[boxOffset + selectedY] != undefined && selectedX == 1 {
@@ -24,11 +26,14 @@ if global.downKeyPressed {
 		selectedY--;
 	} else {
 		selectedY = 0;
-		if boxOffset > 0 {
-			boxOffset--;
-		}
-		if inventOffset > 0 {
-			inventOffset--;
+		if selectedX == 1 {
+			if boxOffset > 0 {
+				boxOffset--;
+			}
+		} else {
+			if inventOffset > 0 {
+				inventOffset--;
+			}
 		}
 	}
 }

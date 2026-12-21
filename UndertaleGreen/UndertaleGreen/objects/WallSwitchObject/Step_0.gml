@@ -6,8 +6,7 @@ if switchFlipped {
 	
 if puzzleSolution {
 	if switchTouched {
-		if global.selectButtonPressed {
-			
+		if global.selectButtonPressed && !instance_exists(MenuObject) {
 			self.switchFlipped = true;
 			global.puzzleSolved[puzzleID] = true;
 		}

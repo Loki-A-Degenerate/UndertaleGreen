@@ -1,5 +1,5 @@
 if distance_to_object(PlayerObject) < 4 {
-	if global.selectButtonPressed {
+	if global.selectButtonPressed && !instance_exists(MenuObject) {
 		//show_debug_message(candyCount);
 		if !instance_exists(MenuYesorNoBoxObject) && candyCount != 0 {
 			with instance_create_layer(0, 0, "Instances", MenuYesorNoBoxObject) {

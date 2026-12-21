@@ -43,14 +43,5 @@ if global.inventory[8] != undefined && inventOffset == 0 {
 if global.dimensionalBox[8] != undefined && boxOffset == 0 {
 	draw_sprite_ext(InventoryArrowSprite, 0, 295, 24, 1, 1, 0, c_white, 1);
 } else if boxOffset > 0 {
-	draw_sprite_ext(InventoryArrowSprite, 0, 295, 177, 1, 1, 180, c_white, 1);
+	draw_sprite_ext(InventoryArrowSprite, 0, 303, 177, 1, 1, 180, c_white, 1);
 }
-
-//___________________________________________
-//############################################################################################
-//ERROR in action number 1
-//of Draw Event for object DimensionalBoxMenuObject:
-//Push :: Execution Error - Variable Index [8] out of range [8] - -9.inventory(100052,8)
-// at gml_Object_DimensionalBoxMenuObject_Draw_64 (line 39) - if global.inventory[8] != undefined && boxOffset == 0 {
-//############################################################################################
-//gml_Object_DimensionalBoxMenuObject_Draw_64 (line 39)

@@ -1,22 +1,38 @@
 draw_sprite_stretched(box, frame, boxRightX, boxTopY, boxRightW, boxRightH);
-var tempInventory = array_create(8, 0);
+var tempInventory = [];
 
 switch menuType {
 	case "item":
-		for (var i = 0; i < array_length(tempInventory); i++) {
+		for (var i = 0; i < 8; i++) {
 			var modifier = 0;
 			if tempInventory == undefined {
-				continue;
+				break;
 			}
-			if selected > 7 {
-				modifier = selected - 7;
-			}
-			tempInventory[i] = global.inventory[i + modifier];
+			tempInventory[i] = global.inventory[i + inventOffset];
 		}
 		for (var i = 0; i < array_length(tempInventory); i++) {
-			draw_text(boxRightX + 22, boxTopY + 14 + (i * 16), tempInventory[i].name);
+			
+			// If the name is too long
+			var itemName = "";
+			if tempInventory[i].name == "Perfect Butterscotch Slice" {
+				itemName = "Perfect Slice";
+			} else if tempInventory[i].name == "Perfect Butterscotch Pie" {
+				itemName = "Perfect Pie";			
+			} else {
+				itemName = tempInventory[i].name;
+			}
+			
+			draw_text(boxRightX + 22, boxTopY + 14 + (i * 16), itemName);
 		}
-		show_debug_message(selected);
+		
+		// Inventory arrow
+		if global.inventory[8 + inventOffset] != undefined {
+			draw_sprite_ext(InventoryArrowSprite, 0, 255, 44, 1, 1, 0, c_white, 1);
+		}
+		if inventOffset > 0 {
+			draw_sprite_ext(InventoryArrowSprite, 0, 264, 166, 1, 1, 180, c_white, 1);
+		}
+		
 		draw_text(boxRightX + 22, boxTopY + 154, "USE");
 		draw_text(boxRightX + 72, boxTopY + 154, "INFO");
 		draw_text(boxRightX + 132, boxTopY + 154, "DROP");

@@ -25,7 +25,7 @@ if global.puzzleSolved[puzzleID] {
 }
 
 if correctPressed == solutionCount && switchTouched {
-	if global.selectButtonPressed {
+	if global.selectButtonPressed && !instance_exists(MenuObject) {
 		switchFlipped = true;
 		global.puzzleSolved[puzzleID] = true;
 	}
