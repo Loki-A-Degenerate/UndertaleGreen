@@ -13,4 +13,5 @@ if endOfText {
 		}
 		instance_destroy(BattleSubMenuObject);
 	}
+
 }

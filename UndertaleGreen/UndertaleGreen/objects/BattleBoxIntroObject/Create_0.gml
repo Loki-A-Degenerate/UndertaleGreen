@@ -18,4 +18,4 @@ textSound = GenTextSound2;
 
 font = UndertaleFontMenuLarge;
 
-shieldMode = true;
+shieldMode = false;

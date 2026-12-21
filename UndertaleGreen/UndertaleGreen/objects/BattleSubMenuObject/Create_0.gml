@@ -17,6 +17,9 @@ textLastX = 350;
 textFirstY = 271;
 textLastY = 303;
 
+textFirstMonsterSelectX = 100;
+textFirstMonsterSelectY = 270;
+
 soul = KindSoul;
 
 selectedX = 0;

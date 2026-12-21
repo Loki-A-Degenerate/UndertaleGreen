@@ -4,11 +4,12 @@ with BattleTransitionObject {
 
 if !instance_exists(BattleSubMenuObject) && !instance_exists(BattleArenaObject) {
 	// Big text box for the combat.
+	var _text = global.monsterEncounter[0].encounterText;
 	if !instance_exists(BattleBoxIntroObject) {
 		with instance_create_layer(0, 0, "BattleInstances", BattleBoxIntroObject) {
-			TextScript("Oh wow, it's a battle!");
+			TextScript(_text);
 		}
-	}
+	} 
 	
 	// Move Soul
 	if global.leftKeyPressed {
@@ -45,6 +46,14 @@ if !instance_exists(BattleSubMenuObject) && !instance_exists(BattleArenaObject) 
 	global.inputConsumed = true;
 }
 
+if instance_exists(BattleBoxIntroObject) {
+	if BattleBoxIntroObject.endOfText {
+		if global.selectButtonPressed {
+			instance_destroy(BattleBoxIntroObject);
+		}
+	}
+}
+
 // Loop back around
 if !instance_exists(BattleArenaObject) {
 	if selected > 3 {
@@ -71,5 +80,3 @@ if global.hp <= 0 {
 }
 
 instance_destroy(SoulBattleTransObject);
-
-//show_debug_message(instance_exists(SoulObject));

@@ -24,5 +24,3 @@ if leftKey { // this bit is ugly, fix if discover something better.
 	panPosY = centY+circleRad;
 	panRotation = 180;
 }
-
-show_debug_message(x);
