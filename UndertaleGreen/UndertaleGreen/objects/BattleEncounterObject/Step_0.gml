@@ -1,1 +1,0 @@
-array_insert(global.monsterEncounter, 0, encounter);

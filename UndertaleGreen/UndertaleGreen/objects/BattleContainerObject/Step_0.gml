@@ -77,6 +77,7 @@ if global.hp <= 0 {
 		inst.soulX = SoulObject.x;
 		inst.soulY = SoulObject.y;
 	layer_destroy_instances("BattleInstances");
+	layer_destroy_instances("Instances");
 }
 
 instance_destroy(SoulBattleTransObject);

@@ -3,6 +3,7 @@ function Monster(_name, _sprite, _hp, _at, _df, _exp, _gold) constructor {
 	sprite = _sprite;
 	
 	hp = _hp;
+	maxHp = _hp;
 	at = _at;
 	df = _df;
 	
@@ -20,5 +21,10 @@ function Monster(_name, _sprite, _hp, _at, _df, _exp, _gold) constructor {
 	static takeDamage = function(_amount) {
 		hp -= _amount;
 		return hp <= 0; // will return true if enemy is killed
+	}
+	
+	dealDamage = function(_amount) {
+		global.hp -= _amount;
+		return global.hp <= 0;
 	}
 }

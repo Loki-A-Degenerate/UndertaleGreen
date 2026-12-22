@@ -14,11 +14,22 @@ boxLargeHeight = boxHeight;
 boxSmallWidth = 190;
 battleStart = true;
 boxSizeChange = 13;
-changing = false;
+changing = true;
 
 shieldMode = false;
 shieldBoxLength = 100;
 
 alarm[0] = 300;
 
-attacks = [];
+attacks = array_create(3, undefined);
+attacksSelected = false;
+attacking = true;
+
+function StartEnemyAttacks() {
+    for (var i = 0; i < array_length(attacks); i++) {
+        if !is_undefined(attacks[i]) {
+            instance_create_layer(0, 0, "BattleInstances", attacks[i]);
+			attacks[i].monster = BattleInitialiserObject.enemy[i].monsterData;
+        }
+    }
+}

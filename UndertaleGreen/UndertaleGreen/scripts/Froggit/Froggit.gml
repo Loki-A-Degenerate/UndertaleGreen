@@ -22,6 +22,8 @@ function Froggit() : Monster( // scripted froggit
 		switch _act {
 			case "Check" :
 				return "FROGGIT - ATK 4 DEF 4\n" + check;
+			case "Offer" :
+				return "Placeholder text, I got other things.";
 			case "Compliment" :
 				return "Froggit didn't understand what you said.";
 			case "Cower" :
@@ -31,6 +33,6 @@ function Froggit() : Monster( // scripted froggit
 	}
 	
 	static PickAttack = function() {
-		return choose(FrogJumpAttack); // I know there's only one.
+		return FrogJumpAttack; // I know there's only one.
 	}
 }

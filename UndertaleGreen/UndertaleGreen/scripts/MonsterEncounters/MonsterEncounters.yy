@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"MonsterEncounters",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"MonsterEncounters",
+  "parent":{
+    "name":"BattleScripts",
+    "path":"folders/Scripts/BattleScripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

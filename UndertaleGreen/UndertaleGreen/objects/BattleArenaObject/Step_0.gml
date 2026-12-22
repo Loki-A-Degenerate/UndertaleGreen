@@ -2,9 +2,9 @@ if global.hp <=0 {
 	exit; 
 }
 
-if battleStart {
+if battleStart && changing {
 	boxWidth -= boxSizeChange;
-	changing = true;
+	
 	if shieldMode {
 		if boxWidth <= shieldBoxLength {
 			boxWidth = shieldBoxLength;
@@ -20,30 +20,45 @@ if battleStart {
 			changing = false;
 		}
 	}
-} else {
-	instance_destroy(SoulObject);
-	instance_destroy(FryingPanObject);
-	changing = true;
+} else if !battleStart && changing {
+	if instance_exists(SoulObject) {
+		instance_destroy(SoulObject);
+	}
+	if instance_exists(FryingPanObject) {
+		instance_destroy(FryingPanObject);
+	}
+	for (var i = 0; i < array_length(attacks); i++) {
+		if !is_undefined(attacks[i]) {
+			instance_destroy(attacks[i]);		
+		}
+	}
 	boxHeight += boxSizeChange;
 	if boxHeight >= boxLargeHeight {
+		
 		boxHeight = boxLargeHeight;
 		boxWidth += boxSizeChange;
+		
 		if boxWidth >= boxLargeWidth {
 			boxWidth = boxLargeWidth;
 			changing = false;
+			
 			instance_destroy();
 		}
 	} 
 }
 
 if !changing {
-	for (var i = 0; i < array_length(global.monsterEncounter); i++) {
-		if global.monsterEncounter[i] != undefined {
-			attacks[i] = global.monsterEncounter[i].PickAttack;
+	if !attacksSelected {
+		for (var i = 0; i < array_length(global.monsterEncounter); i++) {
+			if global.monsterEncounter[i] != undefined {
+				attacks[i] = global.monsterEncounter[i].PickAttack();
+			}
 		}
-		//show_debug_message(global.monsterEncounter[i].PickAttack);
+		attacksSelected = true;
 	}
-	show_debug_message(attacks);
+	
+	if battleStart && attacking {
+		StartEnemyAttacks();
+		attacking = false;
+	}
 }
-
-//show_debug_message(changing);

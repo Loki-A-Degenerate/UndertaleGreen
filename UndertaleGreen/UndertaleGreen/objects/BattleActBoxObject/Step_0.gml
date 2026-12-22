@@ -62,16 +62,22 @@ if global.selectButtonPressed {
 		selectedX = 0;
 		selectedY = 0;
 	} else {
+		var _text = "";
 		if selectedX == 0 {
 			if selectedY == 0 {
-				var _text = currMonster.PerformAct(text[0]);
-				with instance_create_layer(0, 0, "BattleInstances", BattleBoxIntroObject) {
-					TextScript(_text);
-					show_debug_message("creating new box?");
-					
-				}
-				
+				_text = currMonster.PerformAct(text[0]);
+			} else {
+				_text = currMonster.PerformAct(text[2]);
 			}
+		} else {
+			if selectedY == 0 {
+				_text = currMonster.PerformAct(text[1]);
+			} else {
+				_text = currMonster.PerformAct(text[3]);
+			}
+		}
+		with instance_create_layer(0, 0, "BattleInstances", BattleBoxIntroObject) {
+			TextScript(_text);	
 		}
 		//instance_destroy();
 	}

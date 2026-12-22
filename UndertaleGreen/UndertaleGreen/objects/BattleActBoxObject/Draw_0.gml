@@ -15,7 +15,7 @@ if monsterSelect {
 	}
 } else {
 	for (var i = 0; i < 4; i++;) {
-		text[i] = global.monsterEncounter[selectedY].acts[i];
+		text[i] = currMonster.acts[i];
 	}
 	draw_text(textFirstX, textFirstY, text[0]);
 	draw_text(textLastX, textFirstY, text[1]);

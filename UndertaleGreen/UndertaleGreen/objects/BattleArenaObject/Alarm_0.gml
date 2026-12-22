@@ -1,1 +1,2 @@
 battleStart = false;
+changing = true;

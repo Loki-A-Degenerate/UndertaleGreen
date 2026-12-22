@@ -10,8 +10,8 @@
   "name":"FryingPanObject",
   "overriddenProperties":[],
   "parent":{
-    "name":"BattleSystem",
-    "path":"folders/BattleSystem.yy",
+    "name":"Misc",
+    "path":"folders/BattleSystem/Misc.yy",
   },
   "parentObjectId":null,
   "persistent":false,

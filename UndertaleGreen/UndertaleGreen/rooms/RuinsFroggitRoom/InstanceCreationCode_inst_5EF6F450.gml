@@ -1,1 +1,1 @@
-encounter = new Froggit();
+MonsterEncounters(0);
