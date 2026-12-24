@@ -11,6 +11,7 @@ function Froggit() : Monster( // scripted froggit
 	check = "Life is difficult for this enemy.";
 	acts = ["Check", "Offer", "Compliment", "Cower"];
 	encounterText = "Froggit attacks you!";
+	array_insert(spareFood, 0, global.item.food.flyCandy);
 	
 	flavourText = [
 		BattleTextScripts(0)	
@@ -23,7 +24,9 @@ function Froggit() : Monster( // scripted froggit
 			case "Check" :
 				return "FROGGIT - ATK 4 DEF 4\n" + check;
 			case "Offer" :
-				return "Placeholder text, I got other things.";
+				with instance_create_layer(0, 0, "BattleInstances", BattleItemBoxObject) {
+					offeringFood = true;
+				}
 			case "Compliment" :
 				return "Froggit didn't understand what you said.";
 			case "Cower" :

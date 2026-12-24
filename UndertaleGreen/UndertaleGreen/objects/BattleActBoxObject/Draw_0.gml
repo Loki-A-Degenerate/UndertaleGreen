@@ -17,10 +17,14 @@ if monsterSelect {
 	for (var i = 0; i < 4; i++;) {
 		text[i] = currMonster.acts[i];
 	}
-	draw_text(textFirstX, textFirstY, text[0]);
-	draw_text(textLastX, textFirstY, text[1]);
-	draw_text(textFirstX, textLastY, text[2]);
-	draw_text(textLastX, textLastY, text[3]);
+	draw_text(textFirstX, textFirstY, text[0]); // check action
+	if array_contains(global.inventory, currMonster.spareFood[0]) {
+		draw_set_colour(c_lime);
+	}
+	draw_text(textLastX, textFirstY, text[1]); // offer food action
+	draw_set_colour(c_white);
+	draw_text(textFirstX, textLastY, text[2]); // act action one
+	draw_text(textLastX, textLastY, text[3]); // act action two
 }
 draw_sprite(soul, 0, soulX, soulY);
 draw_set_colour(c_white);

@@ -11,6 +11,7 @@ function Monster(_name, _sprite, _hp, _at, _df, _exp, _gold) constructor {
 	gold = _gold;
 	
 	sparable = false;
+	spareFood = [];
 	check = "";
 	acts = ["Check", "Offer"];
 	encounterText = "";
@@ -21,6 +22,11 @@ function Monster(_name, _sprite, _hp, _at, _df, _exp, _gold) constructor {
 	static takeDamage = function(_amount) {
 		hp -= _amount;
 		return hp <= 0; // will return true if enemy is killed
+	}
+	
+	static healHealth = function(_amount) {
+		hp += _amount;
+		return hp > maxHp; // return true if monster healed past full
 	}
 	
 	dealDamage = function(_amount) {
