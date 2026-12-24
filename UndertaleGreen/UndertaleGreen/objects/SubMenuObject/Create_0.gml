@@ -36,3 +36,4 @@ df = global.df;
 gold = global.gold;
 weapon = global.weapon[0];
 armour = global.armour[0];
+patch = global.patch[0];

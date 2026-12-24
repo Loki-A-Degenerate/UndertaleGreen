@@ -9,6 +9,7 @@ selectedY = 0;
 
 spareable = false;
 fleeing = false;
+fleeChance = true;
 
 fleeMessages = "";
 fleeMessageChance = irandom(3);

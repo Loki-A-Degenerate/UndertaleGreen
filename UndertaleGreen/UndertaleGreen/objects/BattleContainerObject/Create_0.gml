@@ -2,9 +2,6 @@
 battleButtons = [FightButtonObject, ActButtonObject, ItemButtonObject, MercyButtonObject];
 battleButtonY = 432;
 
-// The list of enemies
-enemies = [BattleEncounterObject, BattleTransitionObject];
-
 elementsLeftX = 32;
 bottomTextX = 30;
 bottomTextY = 401;
@@ -32,3 +29,6 @@ soulX = soulXLeft;
 soulY = soulYLeft;
 
 maxHP = global.maxHp;
+
+shieldMode = false;
+turns = 0;

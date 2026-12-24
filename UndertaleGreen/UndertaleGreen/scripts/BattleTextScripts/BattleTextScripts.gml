@@ -17,4 +17,5 @@ function BattleTextScripts(_textID) {
 			_text = "The developer forgot to put text here because they suck at game development."
 			break;
 	}
+	return _text;
 }

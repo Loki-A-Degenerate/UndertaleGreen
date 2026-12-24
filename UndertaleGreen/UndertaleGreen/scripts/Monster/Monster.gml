@@ -27,4 +27,9 @@ function Monster(_name, _sprite, _hp, _at, _df, _exp, _gold) constructor {
 		global.hp -= _amount;
 		return global.hp <= 0;
 	}
+	
+	chooseFlavourText = function() {
+		var randomIndex = irandom(array_length(flavourText) - 1);
+		return flavourText[randomIndex];
+	}
 }

@@ -5,6 +5,12 @@ if global.hp <=0 {
 if battleStart && changing {
 	boxWidth -= boxSizeChange;
 	
+			if shieldMode {
+			instance_create_layer(320, 240, "BattleInstances", SoulObject);
+		} else {
+			instance_create_layer(320, 320, "BattleInstances", SoulObject);
+		}
+	
 	if shieldMode {
 		if boxWidth <= shieldBoxLength {
 			boxWidth = shieldBoxLength;
@@ -41,7 +47,7 @@ if battleStart && changing {
 		if boxWidth >= boxLargeWidth {
 			boxWidth = boxLargeWidth;
 			changing = false;
-			
+			BattleContainerObject.turns++;
 			instance_destroy();
 		}
 	} 

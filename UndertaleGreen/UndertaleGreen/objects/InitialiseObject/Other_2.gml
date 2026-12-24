@@ -392,7 +392,8 @@ global.inventory = array_create(16, undefined);
 
 global.mailList = [global.mail.introMail];
 
-global.dimensionalBox = array_create(32, undefined);
+//global.dimensionalBox = array_create(32, undefined);
+global.dimensionalBox = [];
 
 global.weapon = [global.item.weapon.fryingPan];
 global.armour = [global.item.armour.simpleApron];

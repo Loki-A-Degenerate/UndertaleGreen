@@ -12,7 +12,7 @@ var tempBoxInventory = [];
 
 // Box inventory
 for (var i = 0; i < 8; i++) {
-	if global.dimensionalBox[i + boxOffset] != undefined {
+	if !IsIndexLargerThanArray(global.dimensionalBox, i + boxOffset) {
 		tempBoxInventory[i] = global.dimensionalBox[i + boxOffset];
 		draw_text(xx + 178, yy + 28 + (i * 16), tempBoxInventory[i].nameShort);
 	} else {

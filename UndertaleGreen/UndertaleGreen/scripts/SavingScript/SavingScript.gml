@@ -16,6 +16,9 @@ function SavingScript()
 	ini_write_real("Player", "at", global.at);
 	ini_write_real("Player", "df", global.df);
 	ini_write_real("Player", "gold", global.gold);
+	ini_write_string("Player", "weapon", global.weapon[0].name);
+	ini_write_string("Player", "armour", global.armour[0].name);
+	ini_write_string("Player", "patch", global.patch[0].name);
 	
 	var json_puzzle = json_stringify(global.puzzleSolved);
 	ini_write_string("Puzzle", "solved", json_puzzle);	

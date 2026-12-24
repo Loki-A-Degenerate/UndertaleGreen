@@ -41,9 +41,12 @@ switch menuType {
 		draw_text(boxRightX + 16, boxTopY + 14, "''"+ name + "''");
 		draw_text(boxRightX + 118, boxTopY + 14, "LV "+ string(lv));
 		draw_text(boxRightX + 16, boxTopY + 36, "HP "+ string(global.hp)+ " / " + string(hpMax));
+		
 		draw_text(boxRightX + 16, boxTopY + 63, "AT "+string(at)+"("+string(weapon.at)+")");
+		
 		draw_text(boxRightX + 96, boxTopY + 63, "EXP "+string(ex));
-		draw_text(boxRightX + 16, boxTopY + 79, "DF "+string(df)+"("+string(armour.df)+")");
+		
+		draw_text(boxRightX + 16, boxTopY + 79, "DF "+string(df)+"("+string(armour.df + patch.ext_df)+")");
 		draw_text(boxRightX + 96, boxTopY + 79, "NEXT "+string(next));
 		draw_text(boxRightX + 16, boxTopY + 103, "WEAPON: "+weapon.name);
 		draw_text(boxRightX + 16, boxTopY + 119, "ARMOR: "+armour.name);

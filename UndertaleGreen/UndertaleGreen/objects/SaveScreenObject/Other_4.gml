@@ -49,5 +49,13 @@ for (var j = 0; j < min(array_length(box), 32); j++) {
 		global.dimensionalBox[j] = GetItemByName(box[j]);
 	}
 }
+
+var weapon = ini_read_string("Player", "weapon", "");
+var armour = ini_read_string("Player", "armour", "");
+var patch = ini_read_string("Player", "patch", "");
+
+global.weapon[0] = GetItemByName(weapon);
+global.armour[0] = GetItemByName(armour);
+global.patch[0] = GetItemByName(patch);
 	
 ini_close();

@@ -4,7 +4,12 @@ with BattleTransitionObject {
 
 if !instance_exists(BattleSubMenuObject) && !instance_exists(BattleArenaObject) {
 	// Big text box for the combat.
-	var _text = global.monsterEncounter[0].encounterText;
+	var _text = "";
+	if turns == 0 {
+		_text = global.monsterEncounter[0].encounterText;
+	} else {
+		_text = global.monsterEncounter[0].chooseFlavourText();
+	}
 	if !instance_exists(BattleBoxIntroObject) {
 		with instance_create_layer(0, 0, "BattleInstances", BattleBoxIntroObject) {
 			TextScript(_text);

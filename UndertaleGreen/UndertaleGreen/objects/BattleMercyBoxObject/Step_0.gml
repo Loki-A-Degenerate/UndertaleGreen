@@ -45,8 +45,22 @@ switch fleeMessageChance {
 }
 
 if fleeing {
-	if !instance_exists(SoulFleeObject) {
-		instance_create_layer(soulX, soulY, "Instances", SoulFleeObject); // Battle exit script is in here
-		audio_play_sound(SoulEscape, 0, false);
+	
+	// If the patch is the sewn heart fleeing is 100%
+	if global.patch[0] == global.item.patch.sewnHeart {
+		//fleeChance = choose(true, false);
+		fleeChance = false;
+	} else {
+		fleeChance = true;
+	}
+	
+	if fleeChance {
+		if !instance_exists(SoulFleeObject) {
+			instance_create_layer(soulX, soulY, "Instances", SoulFleeObject); // Battle exit script is in here
+			audio_play_sound(SoulEscape, 0, false);
+		}
+	} else {
+		instance_create_layer(0, 0, "BattleInstances", BattleArenaObject);
+		instance_destroy();
 	}
 }
