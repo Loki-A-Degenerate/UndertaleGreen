@@ -20,6 +20,7 @@ function Monster(_name, _sprite, _hp, _at, _df, _exp, _gold) constructor {
 	positionY = 0;
 	
 	static takeDamage = function(_amount) {
+		audio_play_sound(AttackDamageSound, 0, false);
 		hp -= _amount;
 		return hp <= 0; // will return true if enemy is killed
 	}
@@ -30,6 +31,7 @@ function Monster(_name, _sprite, _hp, _at, _df, _exp, _gold) constructor {
 	}
 	
 	dealDamage = function(_amount) {
+		audio_play_sound(Hurt, 0, false);
 		global.hp -= _amount;
 		return global.hp <= 0;
 	}
