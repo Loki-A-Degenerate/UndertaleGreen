@@ -46,9 +46,5 @@ if global.selectButtonPressed {
 
 }
 if !monsterSelect {
-	var centX = room_width / 2;
-	var centY = room_height / 2;
-	if !instance_exists(AttackPlaceHolderObject) { // placeholder, please replace with real one later
-		instance_create_layer(centX, boxTopY + 70, "BattleInstances", AttackPlaceHolderObject);
-	}
+
 }
