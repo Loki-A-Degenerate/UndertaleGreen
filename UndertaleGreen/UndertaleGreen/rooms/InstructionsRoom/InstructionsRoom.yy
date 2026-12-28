@@ -17,8 +17,8 @@
   ],
   "name":"InstructionsRoom",
   "parent":{
-    "name":"Rooms",
-    "path":"folders/Rooms.yy",
+    "name":"MenuRooms",
+    "path":"folders/Rooms/MenuRooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

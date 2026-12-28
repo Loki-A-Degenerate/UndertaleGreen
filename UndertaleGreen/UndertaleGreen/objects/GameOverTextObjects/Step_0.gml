@@ -19,9 +19,11 @@ if textIndex < textLength[page] {
 
 // If text reaches the end
 if textIndex >= textLength[page] {
+	//show_debug_message("hello?");
 	audio_stop_sound(textSound);
 	// Next page
 	if global.selectButtonPressed {
+		show_debug_message("we're in?");
 		if page < pageNumber - 1 {
 			page++;
 			textIndex = 0;
@@ -31,6 +33,8 @@ if textIndex >= textLength[page] {
 		}
 	}
 }
+
+show_debug_message(instance_exists(KeyboardButtonObjects));
 
 var currentChar = max(1, floor(textIndex));
 var prevChar = max(1, floor(prevTextIndex));

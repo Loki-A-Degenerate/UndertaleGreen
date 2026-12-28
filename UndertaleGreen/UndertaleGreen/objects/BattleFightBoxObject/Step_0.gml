@@ -46,5 +46,6 @@ if global.selectButtonPressed {
 
 }
 if !monsterSelect {
-
+	instance_create_layer(0, 0, "BattleInstances", BattleArenaObject);
+	instance_destroy();
 }

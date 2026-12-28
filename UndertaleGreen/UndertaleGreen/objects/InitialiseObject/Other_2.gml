@@ -400,3 +400,5 @@ global.armour = [global.item.armour.simpleApron];
 global.patch = [global.item.patch.sewnHeart];
 
 global.monsterEncounter = array_create(3, undefined);
+
+global.scriptedBattle = false;
