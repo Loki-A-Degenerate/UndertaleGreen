@@ -356,6 +356,7 @@
     {"id":{"name":"ServietteDispenserSprite","path":"sprites/ServietteDispenserSprite/ServietteDispenserSprite.yy",},},
     {"id":{"name":"SmallText2","path":"sprites/SmallText2/SmallText2.yy",},},
     {"id":{"name":"SmallTextSprite","path":"sprites/SmallTextSprite/SmallTextSprite.yy",},},
+    {"id":{"name":"SodaFountainSprite","path":"sprites/SodaFountainSprite/SodaFountainSprite.yy",},},
     {"id":{"name":"SoulFleeSprite","path":"sprites/SoulFleeSprite/SoulFleeSprite.yy",},},
     {"id":{"name":"SoulMenuSprite","path":"sprites/SoulMenuSprite/SoulMenuSprite.yy",},},
     {"id":{"name":"SoulShardsSprite","path":"sprites/SoulShardsSprite/SoulShardsSprite.yy",},},

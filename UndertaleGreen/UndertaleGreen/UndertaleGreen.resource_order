@@ -284,6 +284,7 @@
     {"name":"ServietteDispenserSprite","order":5,"path":"sprites/ServietteDispenserSprite/ServietteDispenserSprite.yy",},
     {"name":"SmallText2","order":1,"path":"sprites/SmallText2/SmallText2.yy",},
     {"name":"SmallTextSprite","order":2,"path":"sprites/SmallTextSprite/SmallTextSprite.yy",},
+    {"name":"SodaFountainSprite","order":17,"path":"sprites/SodaFountainSprite/SodaFountainSprite.yy",},
     {"name":"SoulFleeSprite","order":8,"path":"sprites/SoulFleeSprite/SoulFleeSprite.yy",},
     {"name":"SoulMenuSprite","order":3,"path":"sprites/SoulMenuSprite/SoulMenuSprite.yy",},
     {"name":"SoulShardsSprite","order":6,"path":"sprites/SoulShardsSprite/SoulShardsSprite.yy",},
