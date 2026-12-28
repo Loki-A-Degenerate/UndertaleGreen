@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"RoomDetail",
-    "path":"folders/Sprites/RoomDetail.yy",
+    "name":"DinerDetail",
+    "path":"folders/Sprites/RoomDetail/DinerDetail.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
