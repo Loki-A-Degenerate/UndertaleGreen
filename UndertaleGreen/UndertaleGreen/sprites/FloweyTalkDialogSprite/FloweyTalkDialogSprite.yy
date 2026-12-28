@@ -26,8 +26,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"FloweyFaceSprites",
-    "path":"folders/DialogSystem/FloweyDialog/FloweyFaceSprites.yy",
+    "name":"FloweySmallSprites",
+    "path":"folders/DialogSystem/FloweyDialog/FloweyFaceSprites/FloweySmallSprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
@@ -85,8 +85,8 @@
   "swatchColours":null,
   "swfPrecision":0.5,
   "textureGroupId":{
-    "name":"Default",
-    "path":"texturegroups/Default",
+    "name":"texturegroup3",
+    "path":"texturegroups/texturegroup3",
   },
   "type":0,
   "VTile":false,

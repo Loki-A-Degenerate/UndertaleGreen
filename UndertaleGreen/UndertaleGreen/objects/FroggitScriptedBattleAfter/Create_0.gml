@@ -1,5 +1,5 @@
 soulX = 320;
-soulY = 320;
+soulY = 300;
 
 moveSpeed = 2;
 

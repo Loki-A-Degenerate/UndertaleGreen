@@ -6,7 +6,7 @@ boxHeight = 152;
 
 textWidth = 400;
 textMargin = 64;
-textSpacing = 26;
+textSpacing = 30;
 
 textSpaceY = 20;
 

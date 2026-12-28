@@ -26,8 +26,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"FloweyFaceSprites",
-    "path":"folders/DialogSystem/FloweyDialog/FloweyFaceSprites.yy",
+    "name":"FloweyLargeSprites",
+    "path":"folders/DialogSystem/FloweyDialog/FloweyFaceSprites/FloweyLargeSprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

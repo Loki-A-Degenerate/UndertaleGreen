@@ -1,7 +1,7 @@
 draw_set_colour(c_white);
 draw_set_font(font);
 
-if endOfText {
+if endOfText && !global.scriptedBattle {
 	draw_set_halign(fa_center);
 	draw_text(room_width / 2, 300, "Continue");
 	draw_text(room_width / 2, 348, "Retry");
