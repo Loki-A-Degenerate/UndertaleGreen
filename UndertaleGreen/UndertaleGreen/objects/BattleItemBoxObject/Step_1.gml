@@ -25,7 +25,6 @@ if !offeringFood {
 	for (var j = 0; j < array_length(global.inventory); j++) {
 		var item = undefined;
 		if global.inventory[j] != undefined {
-			show_debug_message(global.inventory[j]);
 			if global.inventory[j].category == "food" {
 				item = global.inventory[j];
 			} else {

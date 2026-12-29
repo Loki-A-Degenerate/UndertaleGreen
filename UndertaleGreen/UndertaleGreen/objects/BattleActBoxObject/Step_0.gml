@@ -77,12 +77,11 @@ if global.selectButtonPressed {
 				_text = currMonster.PerformAct(text[3]); // act two
 			}
 		}
-		if selectedY != 0 && selectedX != 1 {
+		if !(selectedX == 1 && selectedY == 0) {
 			with instance_create_layer(0, 0, "BattleInstances", BattleBoxIntroObject) {
 				TextScript(_text);	
 			}
 		}
-		//instance_destroy();
 	}
 
 }

@@ -22,6 +22,7 @@ function Froggit() : Monster( // scripted froggit
 	static PerformAct = function(_act) {
 		switch _act {
 			case "Check" :
+				
 				return "FROGGIT - ATK 4 DEF 4\n" + check;
 			case "Offer" :
 				with instance_create_layer(0, 0, "BattleInstances", BattleItemBoxObject) {
